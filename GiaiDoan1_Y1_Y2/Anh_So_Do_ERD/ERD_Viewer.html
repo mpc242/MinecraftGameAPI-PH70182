@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Minecraft Game Database - ERD Diagrams Viewer</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+      padding: 24px;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    h1 {
+      color: #38bdf8;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    p.desc {
+      text-align: center;
+      color: #94a3b8;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 40px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .card-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #f1f5f9;
+    }
+    .btn {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover {
+      background: #1d4ed8;
+    }
+    .svg-wrapper {
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: auto;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+    }
+    svg {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>HỆ THỐNG BACK-END GAME MINECRAFT - SƠ ĐỒ ERD</h1>
+    <p class="desc">Assignment Giai đoạn 1 (Y1 + Y2) | Môn Lập trình Back-End Game (GAM106)</p>
+
+    <!-- Card 1: Level 1 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">1. Sơ đồ Thực thể Quan hệ (ERD) Level 1 - Mức Quan niệm (Conceptual)</div>
+        <a class="btn" href="ERD_Level1_Conceptual.svg" download="ERD_Level1_Conceptual.svg">Tải file SVG Level 1</a>
+      </div>
+      <div class="svg-wrapper">
+        <object type="image/svg+xml" data="ERD_Level1_Conceptual.svg" width="1200" height="800"></object>
+      </div>
+    </div>
+
+    <!-- Card 2: Level 2 -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">2. Lược đồ Quan hệ (ERD) Level 2 - Mức Vật lý (Physical Schema - 3NF)</div>
+        <a class="btn" href="ERD_Level2_Physical.svg" download="ERD_Level2_Physical.svg">Tải file SVG Level 2</a>
+      </div>
+      <div class="svg-wrapper">
+        <object type="image/svg+xml" data="ERD_Level2_Physical.svg" width="1350" height="900"></object>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

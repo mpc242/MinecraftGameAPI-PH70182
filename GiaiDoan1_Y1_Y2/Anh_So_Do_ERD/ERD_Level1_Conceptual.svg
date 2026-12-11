@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #1e293b; text-anchor: middle; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #64748b; text-anchor: middle; }
+      .entity-rect { fill: #eff6ff; stroke: #2563eb; stroke-width: 2.5px; rx: 8px; filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.08)); }
+      .entity-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #1e3a8a; text-anchor: middle; }
+      .entity-attr { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .rel-diamond { fill: #fef3c7; stroke: #d97706; stroke-width: 2px; filter: drop-shadow(2px 3px 5px rgba(0,0,0,0.06)); }
+      .rel-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #92400e; text-anchor: middle; }
+      .line { stroke: #475569; stroke-width: 2px; }
+      .cardinality { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #dc2626; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+
+  <!-- Title Header -->
+  <text x="600" y="45" class="title">SƠ ĐỒ THỰC THỂ QUAN HỆ (ERD) LEVEL 1 - CONCEPTUAL ERD</text>
+  <text x="600" y="70" class="subtitle">HỆ THỐNG BACK-END GAME MINECRAFT (ASSIGNMENT GAM106 - GIAI ĐOẠN 1)</text>
+
+  <!-- ENTITIES -->
+
+  <!-- 1. GAMEMODE -->
+  <g transform="translate(80, 140)">
+    <rect width="180" height="120" class="entity-rect"/>
+    <text x="90" y="30" class="entity-title">CHẾ ĐỘ CHƠI (GameMode)</text>
+    <line x1="10" y1="42" x2="170" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>GameModeId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• ModeName</text>
+    <text x="20" y="105" class="entity-attr">• Description</text>
+  </g>
+
+  <!-- 2. WORLD -->
+  <g transform="translate(420, 140)">
+    <rect width="180" height="130" class="entity-rect"/>
+    <text x="90" y="30" class="entity-title">THẾ GIỚI (World)</text>
+    <line x1="10" y1="42" x2="170" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>WorldId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• WorldName</text>
+    <text x="20" y="105" class="entity-attr">• Seed</text>
+    <text x="20" y="125" class="entity-attr">• CreatedDate</text>
+  </g>
+
+  <!-- 3. PLAYER -->
+  <g transform="translate(760, 130)">
+    <rect width="200" height="170" class="entity-rect"/>
+    <text x="100" y="30" class="entity-title">NGƯỜI CHƠI (Player)</text>
+    <line x1="10" y1="42" x2="190" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>PlayerId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• Email (UQ)</text>
+    <text x="20" y="105" class="entity-attr">• PlayerName</text>
+    <text x="20" y="125" class="entity-attr">• Health, Hunger</text>
+    <text x="20" y="145" class="entity-attr">• ExpPoints</text>
+    <text x="20" y="165" class="entity-attr">• CreatedDate</text>
+  </g>
+
+  <!-- 4. RESOURCE -->
+  <g transform="translate(80, 360)">
+    <rect width="180" height="140" class="entity-rect"/>
+    <text x="90" y="30" class="entity-title">TÀI NGUYÊN (Resource)</text>
+    <line x1="10" y1="42" x2="170" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>ResourceId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• ResourceName</text>
+    <text x="20" y="105" class="entity-attr">• ResourceType</text>
+    <text x="20" y="125" class="entity-attr">• Rarity, StackSize</text>
+  </g>
+
+  <!-- 5. ITEM TYPE -->
+  <g transform="translate(80, 580)">
+    <rect width="180" height="110" class="entity-rect"/>
+    <text x="90" y="30" class="entity-title">LOẠI ITEM (ItemType)</text>
+    <line x1="10" y1="42" x2="170" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>ItemTypeId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• TypeName</text>
+    <text x="20" y="105" class="entity-attr">• Description</text>
+  </g>
+
+  <!-- 6. ITEM -->
+  <g transform="translate(420, 560)">
+    <rect width="190" height="160" class="entity-rect"/>
+    <text x="95" y="30" class="entity-title">VẬT PHẨM (Item)</text>
+    <line x1="10" y1="42" x2="180" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>ItemId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• ItemName</text>
+    <text x="20" y="105" class="entity-attr">• ExpCost (Giá Exp)</text>
+    <text x="20" y="125" class="entity-attr">• Version, ImageUrl</text>
+    <text x="20" y="145" class="entity-attr">• IsAvailable</text>
+  </g>
+
+  <!-- 7. TRANSACTION -->
+  <g transform="translate(760, 570)">
+    <rect width="210" height="140" class="entity-rect"/>
+    <text x="105" y="30" class="entity-title">GIAO DỊCH (Transaction)</text>
+    <line x1="10" y1="42" x2="200" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>TransactionId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• ExpSpent</text>
+    <text x="20" y="105" class="entity-attr">• PurchaseDate</text>
+    <text x="20" y="125" class="entity-attr">• Notes</text>
+  </g>
+
+  <!-- 8. QUEST -->
+  <g transform="translate(420, 360)">
+    <rect width="180" height="130" class="entity-rect"/>
+    <text x="90" y="30" class="entity-title">NHIỆM VỤ (Quest)</text>
+    <line x1="10" y1="42" x2="170" y2="42" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="20" y="65" class="entity-attr">• <u>QuestId</u> (PK)</text>
+    <text x="20" y="85" class="entity-attr">• QuestName</text>
+    <text x="20" y="105" class="entity-attr">• ExpReward</text>
+    <text x="20" y="125" class="entity-attr">• Description</text>
+  </g>
+
+  <!-- RELATIONSHIPS (Diamonds & Lines) -->
+
+  <!-- GameMode - World: 1 to N (Thuộc về) -->
+  <line x1="260" y1="200" x2="330" y2="200" class="line"/>
+  <polygon points="340,180 380,200 340,220 300,200" class="rel-diamond"/>
+  <text x="340" y="204" class="rel-text">Có</text>
+  <line x1="380" y1="200" x2="420" y2="200" class="line"/>
+  <text x="270" y="190" class="cardinality">1</text>
+  <text x="400" y="190" class="cardinality">N</text>
+
+  <!-- World - Player: N to N (Tham gia) -->
+  <line x1="600" y1="200" x2="670" y2="200" class="line"/>
+  <polygon points="680,180 720,200 680,220 640,200" class="rel-diamond"/>
+  <text x="680" y="204" class="rel-text">Tham gia</text>
+  <line x1="720" y1="200" x2="760" y2="200" class="line"/>
+  <text x="610" y="190" class="cardinality">N</text>
+  <text x="740" y="190" class="cardinality">N</text>
+
+  <!-- Player - Transaction: 1 to N (Thực hiện mua) -->
+  <line x1="860" y1="300" x2="860" y2="410" class="line"/>
+  <polygon points="860,410 900,440 860,470 820,440" class="rel-diamond"/>
+  <text x="860" y="444" class="rel-text">Mua</text>
+  <line x1="860" y1="470" x2="860" y2="570" class="line"/>
+  <text x="870" y="325" class="cardinality">1</text>
+  <text x="870" y="555" class="cardinality">N</text>
+
+  <!-- Item - Transaction: 1 to N (Được mua) -->
+  <line x1="610" y1="640" x2="670" y2="640" class="line"/>
+  <polygon points="685,620 725,640 685,660 645,640" class="rel-diamond"/>
+  <text x="685" y="644" class="rel-text">Gồm</text>
+  <line x1="725" y1="640" x2="760" y2="640" class="line"/>
+  <text x="625" y="630" class="cardinality">1</text>
+  <text x="740" y="630" class="cardinality">N</text>
+
+  <!-- ItemType - Item: 1 to N (Phân loại) -->
+  <line x1="260" y1="640" x2="330" y2="640" class="line"/>
+  <polygon points="340,620 380,640 340,660 300,640" class="rel-diamond"/>
+  <text x="340" y="644" class="rel-text">Phân loại</text>
+  <line x1="380" y1="640" x2="420" y2="640" class="line"/>
+  <text x="270" y="630" class="cardinality">1</text>
+  <text x="400" y="630" class="cardinality">N</text>
+
+  <!-- Quest - Item: N to 1 (Thưởng Item) -->
+  <line x1="510" y1="490" x2="510" y2="520" class="line"/>
+  <polygon points="510,510 540,530 510,550 480,530" class="rel-diamond"/>
+  <text x="510" y="534" class="rel-text">Thưởng</text>
+  <line x1="510" y1="540" x2="510" y2="560" class="line"/>
+  <text x="520" y="505" class="cardinality">N</text>
+  <text x="520" y="555" class="cardinality">1</text>
+
+  <!-- Player - Quest: N to N (Làm nhiệm vụ) -->
+  <path d="M 760,250 L 680,250 L 680,390 L 600,390" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="680,305 710,325 680,345 650,325" class="rel-diamond"/>
+  <text x="680" y="329" class="rel-text">Làm</text>
+  <text x="735" y="245" class="cardinality">N</text>
+  <text x="615" y="380" class="cardinality">N</text>
+
+  <!-- Resource - World: N to N (Khai thác trong World) -->
+  <path d="M 170,360 L 170,310 L 450,310 L 450,270" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="310,290 340,310 310,330 280,310" class="rel-diamond"/>
+  <text x="310" y="314" class="rel-text">Chứa</text>
+  <text x="180" y="340" class="cardinality">N</text>
+  <text x="460" y="295" class="cardinality">N</text>
+
+</svg>
